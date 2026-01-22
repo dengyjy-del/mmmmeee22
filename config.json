@@ -1,0 +1,56 @@
+{
+  "telegramBotToken": "8296286687:AAHqao9j9A18TN9fpGyBBxw2dZt0-X6PPQM",
+  "telegramUserIds": [
+    630046207
+  ],
+  "accounts": [
+    {
+      "name": "Основной",
+      "authToken": "WEB17d49d981ac591164d4b198766bf03311239a26c71860eddd4814d8754844445",
+      "proxyUrl": "http://WUkyj7:Fw3FJU@45.95.151.99:8000",
+      "enabled": true,
+      "isMaster": true,
+      "maxPositionUsd": 100,
+      "leverageMin": 10,
+      "leverageMax": 20,
+      "id": "c187c4ce-d387-4035-ac74-a531fc2c559d",
+      "proxyType": "http",
+      "lastBalance": 378.78103799
+    }
+  ],
+  "settings": {
+    "delayMinMs": 0,
+    "delayMaxMs": 1000,
+    "priceDeviationPercent": 1,
+    "leverageSpread": 10,
+    "copyOpenPositions": true,
+    "copyClosePositions": true,
+    "copyTpSl": true,
+    "signalsEnabled": true,
+    "signalEntryOffset": -0.5,
+    "signalTpOffset": 1,
+    "signalCancelTimeMin": 60,
+    "signalCancelTimeMax": 180
+  },
+  "contractLimits": {
+    "SUBHUB_USDT": 2100,
+    "PING_USDT": 2900,
+    "LITKEY_USDT": 200,
+    "AT_USDT": 75000,
+    "PLANCK_USDT": 360,
+    "ARCSOL_USDT": 3700,
+    "GUA_USDT": 105,
+    "NB_USDT": 850,
+    "BLUE_USDT": 2250,
+    "TYCOON_USDT": 700,
+    "POP_USDT": 500,
+    "RION_USDT": 700,
+    "DIGI_USDT": 3300,
+    "BEST_USDT": 400,
+    "ORE_USDT": 70,
+    "SEEK_USDT": 360,
+    "BIT_USDT": 13000,
+    "ESUQIE_USDT": 120,
+    "PIPE_USDT": 80
+  }
+}
